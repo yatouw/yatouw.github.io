@@ -1,5 +1,6 @@
 <script>
   import "../app.css";
+  import logo from "$lib/assets/logo.png";
 
   let navItems = [
     { name: "Home", href: "/" },
@@ -24,8 +25,12 @@
 <nav class="nav-bar" class:nav-scrolled={scrolled}>
   <div class="container mx-auto flex justify-between items-center px-6">
     <a href="/" class="brand-title">
-      <span class="brand-name">Jayvee</span>
-      <span class="brand-subtitle">PORTFOLIO</span>
+      <img src={logo} alt="Jayvee Logo" class="brand-logo" />
+      <span class="brand-divider"></span>
+      <div class="brand-text">
+        <span class="brand-name">Jayvee</span>
+        <span class="brand-subtitle">PORTFOLIO</span>
+      </div>
     </a>
 
     <!-- Desktop -->

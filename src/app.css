@@ -42,6 +42,24 @@ body {
 .brand-title {
   text-decoration: none;
   display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.brand-text {
+  display: flex;
   flex-direction: column;
   line-height: 1.05;
   gap: 0.15rem;
