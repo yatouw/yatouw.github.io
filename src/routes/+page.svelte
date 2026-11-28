@@ -2,8 +2,6 @@
   import dp from "$lib/assets/dp.jpg";
   import ecommerce1 from "$lib/assets/ecommerce1.png";
   import ecommerce2 from "$lib/assets/ecommerce2.png";
-  import cepa1 from "$lib/assets/cepa1.png";
-  import cepa2 from "$lib/assets/cepa2.png";
 
   interface Project {
     title: string;
@@ -20,14 +18,6 @@
         "A fully functional e-commerce site built with Angular and PHP.",
       tags: ["Angular", "PHP", "MySQL"],
       image: [ecommerce1, ecommerce2],
-      currentImageIndex: 0,
-    },
-    {
-      title: "CEPA Project",
-      description:
-        "Community Extension Participation Attendance: A platform designed to streamline community event participation.",
-      tags: ["Web App", "Community", "Attendance"],
-      image: [cepa1, cepa2],
       currentImageIndex: 0,
     },
   ];
