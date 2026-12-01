@@ -106,7 +106,9 @@
 <footer class="site-footer">
   <div class="footer-content">
     <p class="footer-text">
-      © 2026 Jayvee. Built with <span class="highlighted-text">♥</span> and SvelteKit.
+      © 2026 Jayvee. Built and Designed with <span class="highlighted-text"
+        >♥</span
+      > using SvelteKit hosted on GitHub Pages.
     </p>
   </div>
 </footer>
